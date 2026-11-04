@@ -1,9 +1,18 @@
-# NowBar sürümleri
+<a href="https://nowbar.tech"><img width="100%" src="cards/header.svg" alt="NowBar: A Dynamic Island for Windows." /></a>
 
-Bu depo sadece [NowBar](https://nowbar.ensomg.com) kurulum dosyalarını barındırır. İndirmek için: **[nowbar.ensomg.com/indir](https://nowbar.ensomg.com/indir/)** ya da sağdaki **Releases**.
+<p align="center">
+  <a href="https://nowbar.tech"><img width="32%" src="cards/btn-demo.svg" alt="Website" /></a>
+  <a href="https://github.com/ensomg/nowbar-releases/releases"><img width="32%" src="cards/btn-download.svg" alt="Releases" /></a>
+</p>
 
-Her exe'nin SHA-256'sı sürüm notunda ve sitede yazar; uygulama güncellemeleri ayrıca imzayla doğrulanır.
+<img width="100%" src="cards/features.svg" alt="Features of NowBar" />
+
+<img width="100%" src="cards/stack.svg" alt="Stack: tauri, react, ts, rust" />
+
+## Install
+
+Download the latest installer from Releases.
 
 ---
 
-Installers for [NowBar](https://nowbar.ensomg.com) only. Download from **[nowbar.ensomg.com/indir](https://nowbar.ensomg.com/indir/)** or **Releases**. Each exe's SHA-256 is in its release notes and on the site; in-app updates are also signature-checked.
+Built by [ensomg](https://ensomg.com).
